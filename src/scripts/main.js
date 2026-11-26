@@ -1,6 +1,6 @@
 AOS.init();
 
-const dataDoEvento = new Date("jun 1, 2025 19:00:00");
+const dataDoEvento = new Date("jun 1, 2027 19:00:00");
 const timeStampDoEvento = dataDoEvento.getTime();
 
 const contaAsHoras = setInterval(function() {
@@ -39,6 +39,6 @@ const contaAsHoras = setInterval(function() {
 
     if (distanciaAteOEvento < 0) {
         clearInterval(contaAsHoras);
-        document.querySelector('.hero__contador').innerHTML = 'A festa já começou! Obrigada por celebrar comigo';
+        document.querySelector('.hero__contador').innerHTML = 'The party has started! Thank you for celebrating with me';
     }
 }, 1000);
